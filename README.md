@@ -36,7 +36,7 @@ CRUD 処理、テンプレート連携、ユーザー管理の流れを学習す
 
 ## ディレクトリ構成
 
-'''text
+```text
 book_apps-main/
 ├── accounts/ # ユーザー認証関連アプリ
 ├── book/ # 書籍管理アプリ
@@ -47,7 +47,7 @@ book_apps-main/
 ├── thumbnails/ # 画像関連ファイル
 ├── db.sqlite3 # SQLite データベース
 ├── manage.py # Django 管理用スクリプト
-'''
+```
 
 ---
 
